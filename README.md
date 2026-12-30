@@ -1,36 +1,24 @@
-# Curso de HTML5 e CSS3 — Curso em Vídeo 🌐
+# HTML5 e CSS3 · Curso em Vídeo
 
-Exercícios e anotações do curso gratuito de HTML5 e CSS3 do professor **Gustavo Guanabara** (Curso em Vídeo no YouTube).
+Na [primeira aula](./Conceitos/Aulas/aula01-ola-mundo.html), apliquei a mesma regra de CSS a dois títulos `h1`. Entre eles, deixei um `h2` com o estilo padrão do navegador. Assim dá para ver, na mesma página, quais elementos o seletor alcança.
 
-> Repositório em constante atualização conforme avanço no curso.
+## Como experimentar
+
+1. Baixe [aula01-ola-mundo.html](./Conceitos/Aulas/aula01-ola-mundo.html) e abra o arquivo no navegador.
+2. No editor de texto, procure a regra `h1` dentro de `<style>` e troque `color: blue` por `color: green`.
+3. Salve e atualize a página. Os dois títulos mudam de cor e o subtítulo mantém a aparência original.
 
 ## Estrutura
 
-```
-├── Conceitos/Aulas/    # Arquivos HTML das aulas práticas
-├── Materiais/          # Materiais de apoio do curso
-└── README.md
-```
-
-## Aulas
-
-| Aula | Tema | Arquivo |
-|------|------|---------|
-| 01 | Olá, Mundo! | [aula01-ola-mundo.html](./Conceitos/Aulas/aula01-ola-mundo.html) |
-
-## Tecnologias
-
-- HTML5
-- CSS3
+- [Conceitos/Aulas](./Conceitos/Aulas) reúne os exercícios que fiz durante o curso.
+- [Materiais](./Materiais) contém os arquivos de apoio do curso, incluindo o material do [projeto Google Glass](./Materiais/curso-html5-pacote01/projeto-glass-html5).
 
 ## Sobre o curso
 
-Curso gratuito e completo de HTML5 e CSS3 disponível no YouTube, ministrado pelo professor Gustavo Guanabara. Referência para quem está começando no desenvolvimento web.
+Estudo desenvolvimento web pelo curso gratuito de HTML5 e CSS3 do professor **Gustavo Guanabara**, disponível no canal Curso em Vídeo, no YouTube.
 
-## Sobre mim
+## Outros estudos
 
-Acompanho esse curso como parte da minha transição para a área de tecnologia. Meus outros repositórios de estudo:
-
-- [projetos-python](https://github.com/victormrreis/projetos-python) — Projetos práticos em Python
-- [curso-python-udemy](https://github.com/victormrreis/curso-python-udemy) — Curso de Python na Udemy
-- [Site-Imersao-Alura](https://github.com/victormrreis/Site-Imersao-Alura) — Site da Imersão Front-End da Alura
+- [Site da Imersão Front-End da Alura](https://github.com/victormrreis/site-imersao-alura) — página de uma loja fictícia de EPIs com HTML e CSS.
+- [Projetos em Python](https://github.com/victormrreis/projetos-python) — programas de terminal e exercícios de orientação a objetos.
+- [Curso de Python na Udemy](https://github.com/victormrreis/curso-python-udemy) — exemplos organizados por aula.
